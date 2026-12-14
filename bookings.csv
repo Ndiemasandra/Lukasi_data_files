@@ -1,0 +1,603 @@
+"booking_id","check_in","check_out","meal_status","customer_notes"
+1,2026-03-16,2026-03-26,bed & breakfast,Extra towels requested
+2,2026-02-14,2026-02-21,all inclusive,"Early check-in requested, subject to availability"
+3,2026-03-24,2026-04-03,room only,""
+4,2026-04-04,2026-04-06,bed & breakfast,Family room preferred
+5,2026-05-27,2026-06-01,all inclusive,""
+6,2026-03-14,2026-03-20,bed & breakfast,Airport transfer requested
+7,2026-04-26,2026-05-03,all inclusive,Vegetarian meals requested
+8,2026-01-13,2026-01-16,bed & breakfast,""
+9,2026-01-18,2026-01-23,all inclusive,""
+10,2026-03-15,2026-03-19,all inclusive,Late arrival expected
+11,2026-01-14,2026-01-20,bed & breakfast,High floor preferred
+12,2026-01-21,2026-01-22,all inclusive,""
+13,2026-02-11,2026-02-20,room only,Vegetarian meals requested
+14,2026-05-13,2026-05-19,all inclusive,"Early check-in requested, subject to availability"
+15,2026-03-24,2026-04-01,bed & breakfast,Extra towels requested
+16,2026-05-16,2026-05-21,bed & breakfast,Quiet room preferred
+17,2026-02-14,2026-02-23,all inclusive,Extra towels requested
+18,2026-02-21,2026-02-27,room only,""
+19,2026-01-16,2026-01-17,room only,High floor preferred
+20,2026-05-30,2026-05-31,room only,""
+21,2026-02-03,2026-02-12,bed & breakfast,""
+22,2026-04-12,2026-04-21,bed & breakfast,Airport transfer requested
+23,2026-02-27,2026-03-04,room only,Connecting rooms requested
+24,2026-01-02,2026-01-10,bed & breakfast,Celebrating a birthday
+25,2026-05-07,2026-05-15,room only,""
+26,2026-05-23,2026-05-27,all inclusive,Quiet room preferred
+27,2026-05-17,2026-05-19,bed & breakfast,""
+28,2026-04-25,2026-04-28,room only,""
+29,2026-02-04,2026-02-12,all inclusive,Vegetarian meals requested
+30,2026-01-27,2026-02-05,all inclusive,Extra bed requested
+31,2026-04-14,2026-04-15,bed & breakfast,""
+32,2026-05-29,2026-06-08,bed & breakfast,""
+33,2026-01-13,2026-01-18,all inclusive,""
+34,2026-05-29,2026-05-31,all inclusive,Late arrival expected
+35,2026-03-23,2026-03-29,bed & breakfast,High floor preferred
+36,2026-05-19,2026-05-21,bed & breakfast,Extra towels requested
+37,2026-04-24,2026-04-29,all inclusive,Connecting rooms requested
+38,2026-01-15,2026-01-19,all inclusive,Quiet room preferred
+39,2026-04-21,2026-04-27,all inclusive,Late arrival expected
+40,2026-02-24,2026-02-26,all inclusive,Vegetarian meals requested
+41,2026-03-21,2026-03-25,all inclusive,"Early check-in requested, subject to availability"
+42,2026-04-01,2026-04-08,bed & breakfast,""
+43,2026-02-18,2026-02-19,bed & breakfast,""
+44,2026-02-01,2026-02-03,room only,"Early check-in requested, subject to availability"
+45,2026-02-16,2026-02-23,bed & breakfast,""
+46,2026-03-30,2026-04-08,all inclusive,Celebrating a birthday
+47,2026-02-03,2026-02-12,bed & breakfast,""
+48,2026-04-25,2026-04-29,bed & breakfast,Airport transfer requested
+49,2026-03-16,2026-03-23,room only,""
+50,2026-01-04,2026-01-13,room only,"Early check-in requested, subject to availability"
+51,2026-01-24,2026-01-25,bed & breakfast,High floor preferred
+52,2026-02-04,2026-02-10,all inclusive,""
+53,2026-03-29,2026-04-08,bed & breakfast,Vegetarian meals requested
+54,2026-02-14,2026-02-21,bed & breakfast,Celebrating a birthday
+55,2026-05-30,2026-06-01,all inclusive,Vegetarian meals requested
+56,2026-05-02,2026-05-11,room only,""
+57,2026-03-28,2026-04-01,all inclusive,"Early check-in requested, subject to availability"
+58,2026-05-12,2026-05-19,bed & breakfast,Extra bed requested
+59,2026-04-13,2026-04-17,all inclusive,Vegetarian meals requested
+60,2026-02-16,2026-02-26,bed & breakfast,Extra towels requested
+61,2026-02-11,2026-02-14,bed & breakfast,""
+62,2026-05-27,2026-06-05,all inclusive,""
+63,2026-04-06,2026-04-07,all inclusive,Quiet room preferred
+64,2026-03-19,2026-03-25,bed & breakfast,High floor preferred
+65,2026-05-30,2026-06-05,bed & breakfast,""
+66,2026-01-26,2026-01-27,bed & breakfast,Late arrival expected
+67,2026-04-24,2026-04-28,bed & breakfast,High floor preferred
+68,2026-01-05,2026-01-10,all inclusive,""
+69,2026-05-23,2026-05-26,room only,Quiet room preferred
+70,2026-05-20,2026-05-22,all inclusive,Late arrival expected
+71,2026-04-04,2026-04-13,bed & breakfast,Airport transfer requested
+72,2026-02-06,2026-02-08,all inclusive,High floor preferred
+73,2026-01-07,2026-01-17,all inclusive,""
+74,2026-01-15,2026-01-23,all inclusive,Celebrating a birthday
+75,2026-01-21,2026-01-28,bed & breakfast,Family room preferred
+76,2026-04-02,2026-04-12,bed & breakfast,Vegetarian meals requested
+77,2026-03-15,2026-03-16,all inclusive,Extra towels requested
+78,2026-04-22,2026-05-01,bed & breakfast,""
+79,2026-04-09,2026-04-14,room only,""
+80,2026-04-27,2026-05-01,room only,Vegetarian meals requested
+81,2026-03-20,2026-03-27,room only,""
+82,2026-04-24,2026-04-25,bed & breakfast,Vegetarian meals requested
+83,2026-04-03,2026-04-06,all inclusive,High floor preferred
+84,2026-04-01,2026-04-09,room only,""
+85,2026-03-27,2026-03-31,bed & breakfast,Ground floor room preferred
+86,2026-05-26,2026-06-05,bed & breakfast,""
+87,2026-03-15,2026-03-16,room only,Ground floor room preferred
+88,2026-02-09,2026-02-14,all inclusive,Ground floor room preferred
+89,2026-02-09,2026-02-10,room only,Vegetarian meals requested
+90,2026-02-21,2026-03-02,room only,High floor preferred
+91,2026-04-18,2026-04-21,room only,Airport transfer requested
+92,2026-04-10,2026-04-13,room only,Late arrival expected
+93,2026-02-01,2026-02-04,room only,Extra bed requested
+94,2026-04-11,2026-04-21,all inclusive,""
+95,2026-05-21,2026-05-26,bed & breakfast,""
+96,2026-02-08,2026-02-12,all inclusive,""
+97,2026-04-22,2026-05-01,bed & breakfast,Celebrating a birthday
+98,2026-03-14,2026-03-21,bed & breakfast,Extra bed requested
+99,2026-04-27,2026-05-05,bed & breakfast,""
+100,2026-04-11,2026-04-17,bed & breakfast,""
+101,2026-01-04,2026-01-12,all inclusive,""
+102,2026-03-29,2026-03-31,bed & breakfast,Ground floor room preferred
+103,2026-04-06,2026-04-07,bed & breakfast,""
+104,2026-04-19,2026-04-22,all inclusive,Late arrival expected
+105,2026-04-24,2026-04-30,bed & breakfast,""
+106,2026-04-21,2026-04-22,bed & breakfast,""
+107,2026-02-02,2026-02-06,bed & breakfast,""
+108,2026-01-27,2026-01-29,room only,""
+109,2026-05-04,2026-05-12,all inclusive,"Early check-in requested, subject to availability"
+110,2026-05-28,2026-06-06,room only,Celebrating a birthday
+111,2026-05-30,2026-06-07,room only,Connecting rooms requested
+112,2026-01-29,2026-02-06,all inclusive,Airport transfer requested
+113,2026-03-19,2026-03-25,bed & breakfast,Ground floor room preferred
+114,2026-04-01,2026-04-07,bed & breakfast,Extra towels requested
+115,2026-01-15,2026-01-16,bed & breakfast,""
+116,2026-02-11,2026-02-16,bed & breakfast,""
+117,2026-01-28,2026-02-05,bed & breakfast,Celebrating a birthday
+118,2026-05-30,2026-06-01,all inclusive,Airport transfer requested
+119,2026-05-13,2026-05-20,bed & breakfast,""
+120,2026-03-14,2026-03-22,all inclusive,Vegetarian meals requested
+121,2026-01-04,2026-01-14,bed & breakfast,Late arrival expected
+122,2026-03-18,2026-03-22,room only,""
+123,2026-01-05,2026-01-12,room only,"Early check-in requested, subject to availability"
+124,2026-01-14,2026-01-24,all inclusive,Vegetarian meals requested
+125,2026-03-03,2026-03-04,bed & breakfast,"Early check-in requested, subject to availability"
+126,2026-02-17,2026-02-22,all inclusive,"Early check-in requested, subject to availability"
+127,2026-03-25,2026-04-01,bed & breakfast,Late arrival expected
+128,2026-05-24,2026-06-03,bed & breakfast,Airport transfer requested
+129,2026-03-11,2026-03-18,bed & breakfast,Quiet room preferred
+130,2026-05-23,2026-05-30,all inclusive,""
+131,2026-03-15,2026-03-20,room only,Family room preferred
+132,2026-05-21,2026-05-27,bed & breakfast,Late arrival expected
+133,2026-05-13,2026-05-21,bed & breakfast,""
+134,2026-01-10,2026-01-14,all inclusive,Ground floor room preferred
+135,2026-01-09,2026-01-11,bed & breakfast,Airport transfer requested
+136,2026-05-29,2026-06-07,bed & breakfast,High floor preferred
+137,2026-01-05,2026-01-14,bed & breakfast,Late arrival expected
+138,2026-03-03,2026-03-06,all inclusive,Late arrival expected
+139,2026-01-03,2026-01-07,all inclusive,""
+140,2026-04-15,2026-04-24,all inclusive,""
+141,2026-01-14,2026-01-16,room only,Extra towels requested
+142,2026-05-28,2026-05-30,bed & breakfast,"Early check-in requested, subject to availability"
+143,2026-01-10,2026-01-19,bed & breakfast,""
+144,2026-01-30,2026-02-03,bed & breakfast,"Early check-in requested, subject to availability"
+145,2026-03-23,2026-03-31,bed & breakfast,"Early check-in requested, subject to availability"
+146,2026-01-13,2026-01-19,bed & breakfast,Vegetarian meals requested
+147,2026-02-21,2026-02-27,bed & breakfast,""
+148,2026-03-10,2026-03-14,room only,""
+149,2026-02-24,2026-02-28,bed & breakfast,Quiet room preferred
+150,2026-04-19,2026-04-23,room only,Airport transfer requested
+151,2026-04-30,2026-05-04,all inclusive,Airport transfer requested
+152,2026-05-13,2026-05-15,room only,"Early check-in requested, subject to availability"
+153,2026-01-28,2026-02-01,all inclusive,Extra bed requested
+154,2026-03-25,2026-03-31,bed & breakfast,Ground floor room preferred
+155,2026-05-23,2026-05-24,bed & breakfast,Connecting rooms requested
+156,2026-03-20,2026-03-22,all inclusive,Extra bed requested
+157,2026-01-05,2026-01-15,all inclusive,Extra towels requested
+158,2026-02-23,2026-02-25,bed & breakfast,Extra bed requested
+159,2026-02-23,2026-03-04,room only,Vegetarian meals requested
+160,2026-03-20,2026-03-24,all inclusive,Quiet room preferred
+161,2026-03-17,2026-03-27,room only,""
+162,2026-04-14,2026-04-16,all inclusive,High floor preferred
+163,2026-02-26,2026-02-27,all inclusive,Quiet room preferred
+164,2026-05-17,2026-05-20,bed & breakfast,"Early check-in requested, subject to availability"
+165,2026-02-15,2026-02-23,room only,"Early check-in requested, subject to availability"
+166,2026-05-17,2026-05-26,room only,Late arrival expected
+167,2026-05-03,2026-05-07,bed & breakfast,""
+168,2026-04-01,2026-04-03,bed & breakfast,""
+169,2026-05-22,2026-05-25,all inclusive,Family room preferred
+170,2026-01-12,2026-01-13,bed & breakfast,Ground floor room preferred
+171,2026-04-04,2026-04-10,all inclusive,""
+172,2026-01-04,2026-01-05,bed & breakfast,High floor preferred
+173,2026-01-22,2026-02-01,bed & breakfast,High floor preferred
+174,2026-01-10,2026-01-11,room only,Extra towels requested
+175,2026-01-29,2026-02-06,all inclusive,""
+176,2026-03-29,2026-04-05,all inclusive,""
+177,2026-04-01,2026-04-03,room only,Ground floor room preferred
+178,2026-03-29,2026-04-01,bed & breakfast,Late arrival expected
+179,2026-01-10,2026-01-14,all inclusive,Late arrival expected
+180,2026-04-17,2026-04-20,bed & breakfast,""
+181,2026-02-15,2026-02-22,bed & breakfast,""
+182,2026-03-27,2026-04-04,all inclusive,"Early check-in requested, subject to availability"
+183,2026-02-13,2026-02-22,bed & breakfast,Ground floor room preferred
+184,2026-04-01,2026-04-06,bed & breakfast,""
+185,2026-02-28,2026-03-07,bed & breakfast,Ground floor room preferred
+186,2026-05-08,2026-05-13,room only,Connecting rooms requested
+187,2026-05-18,2026-05-23,bed & breakfast,Vegetarian meals requested
+188,2026-04-15,2026-04-23,bed & breakfast,Quiet room preferred
+189,2026-04-16,2026-04-22,room only,""
+190,2026-03-17,2026-03-22,room only,Extra bed requested
+191,2026-02-28,2026-03-05,all inclusive,""
+192,2026-05-05,2026-05-11,bed & breakfast,Airport transfer requested
+193,2026-03-27,2026-04-06,all inclusive,Extra towels requested
+194,2026-03-22,2026-03-26,all inclusive,""
+195,2026-03-23,2026-03-30,room only,Extra towels requested
+196,2026-01-24,2026-01-28,bed & breakfast,Vegetarian meals requested
+197,2026-01-10,2026-01-12,all inclusive,Extra bed requested
+198,2026-02-15,2026-02-18,bed & breakfast,Celebrating a birthday
+199,2026-02-04,2026-02-14,all inclusive,""
+200,2026-05-19,2026-05-22,all inclusive,Vegetarian meals requested
+201,2026-04-22,2026-04-27,room only,""
+202,2026-03-25,2026-04-02,all inclusive,Ground floor room preferred
+203,2026-03-22,2026-03-23,room only,Airport transfer requested
+204,2026-02-16,2026-02-21,bed & breakfast,""
+205,2026-01-01,2026-01-04,bed & breakfast,""
+206,2026-05-23,2026-05-24,bed & breakfast,""
+207,2026-01-29,2026-02-03,bed & breakfast,Celebrating a birthday
+208,2026-01-13,2026-01-14,bed & breakfast,""
+209,2026-02-11,2026-02-12,room only,Extra bed requested
+210,2026-02-05,2026-02-08,bed & breakfast,Airport transfer requested
+211,2026-04-17,2026-04-25,bed & breakfast,Ground floor room preferred
+212,2026-05-25,2026-05-26,bed & breakfast,"Early check-in requested, subject to availability"
+213,2026-04-26,2026-04-28,all inclusive,Celebrating a birthday
+214,2026-02-24,2026-03-01,all inclusive,""
+215,2026-05-07,2026-05-11,all inclusive,Celebrating a birthday
+216,2026-05-12,2026-05-18,bed & breakfast,High floor preferred
+217,2026-01-28,2026-02-07,bed & breakfast,Extra towels requested
+218,2026-01-21,2026-01-22,all inclusive,""
+219,2026-04-14,2026-04-17,bed & breakfast,Connecting rooms requested
+220,2026-04-03,2026-04-09,all inclusive,""
+221,2026-03-11,2026-03-13,all inclusive,Family room preferred
+222,2026-01-21,2026-01-29,bed & breakfast,""
+223,2026-04-05,2026-04-08,bed & breakfast,Extra towels requested
+224,2026-01-09,2026-01-15,all inclusive,Extra bed requested
+225,2026-01-05,2026-01-12,room only,""
+226,2026-05-15,2026-05-24,all inclusive,Quiet room preferred
+227,2026-05-28,2026-05-29,room only,""
+228,2026-03-08,2026-03-10,bed & breakfast,Extra towels requested
+229,2026-02-19,2026-03-01,all inclusive,Extra bed requested
+230,2026-05-02,2026-05-10,all inclusive,""
+231,2026-01-22,2026-01-30,bed & breakfast,High floor preferred
+232,2026-04-18,2026-04-27,room only,Celebrating a birthday
+233,2026-03-23,2026-04-01,room only,"Early check-in requested, subject to availability"
+234,2026-01-13,2026-01-16,all inclusive,Celebrating a birthday
+235,2026-04-21,2026-05-01,all inclusive,Airport transfer requested
+236,2026-04-12,2026-04-21,room only,Ground floor room preferred
+237,2026-04-03,2026-04-09,all inclusive,"Early check-in requested, subject to availability"
+238,2026-03-27,2026-04-02,all inclusive,Extra towels requested
+239,2026-01-02,2026-01-12,bed & breakfast,"Early check-in requested, subject to availability"
+240,2026-02-16,2026-02-21,bed & breakfast,High floor preferred
+241,2026-03-23,2026-03-25,bed & breakfast,"Early check-in requested, subject to availability"
+242,2026-02-26,2026-03-04,bed & breakfast,Airport transfer requested
+243,2026-01-29,2026-02-06,bed & breakfast,""
+244,2026-04-03,2026-04-06,all inclusive,Ground floor room preferred
+245,2026-03-21,2026-03-28,bed & breakfast,Late arrival expected
+246,2026-04-06,2026-04-09,bed & breakfast,"Early check-in requested, subject to availability"
+247,2026-04-08,2026-04-18,all inclusive,Quiet room preferred
+248,2026-03-13,2026-03-14,bed & breakfast,""
+249,2026-05-11,2026-05-21,all inclusive,Late arrival expected
+250,2026-01-27,2026-01-28,room only,Ground floor room preferred
+251,2026-04-21,2026-04-23,bed & breakfast,Airport transfer requested
+252,2026-02-20,2026-02-22,bed & breakfast,""
+253,2026-01-15,2026-01-18,bed & breakfast,Extra bed requested
+254,2026-01-15,2026-01-25,all inclusive,""
+255,2026-03-03,2026-03-09,all inclusive,Extra bed requested
+256,2026-02-06,2026-02-10,bed & breakfast,Extra bed requested
+257,2026-04-15,2026-04-20,all inclusive,Quiet room preferred
+258,2026-01-12,2026-01-22,all inclusive,""
+259,2026-01-02,2026-01-08,all inclusive,Celebrating a birthday
+260,2026-01-30,2026-02-05,room only,Ground floor room preferred
+261,2026-05-09,2026-05-13,bed & breakfast,Ground floor room preferred
+262,2026-04-19,2026-04-28,all inclusive,Ground floor room preferred
+263,2026-04-06,2026-04-07,all inclusive,High floor preferred
+264,2026-04-08,2026-04-18,all inclusive,Extra bed requested
+265,2026-02-26,2026-03-08,bed & breakfast,Airport transfer requested
+266,2026-01-12,2026-01-21,all inclusive,Quiet room preferred
+267,2026-03-14,2026-03-19,bed & breakfast,Airport transfer requested
+268,2026-03-25,2026-03-30,all inclusive,""
+269,2026-01-17,2026-01-19,bed & breakfast,Connecting rooms requested
+270,2026-05-02,2026-05-03,all inclusive,Celebrating a birthday
+271,2026-04-05,2026-04-09,room only,""
+272,2026-02-12,2026-02-14,all inclusive,Late arrival expected
+273,2026-05-09,2026-05-17,all inclusive,Late arrival expected
+274,2026-03-24,2026-04-01,all inclusive,High floor preferred
+275,2026-02-14,2026-02-18,bed & breakfast,Airport transfer requested
+276,2026-01-15,2026-01-24,bed & breakfast,""
+277,2026-05-08,2026-05-12,all inclusive,High floor preferred
+278,2026-05-27,2026-05-30,room only,Connecting rooms requested
+279,2026-02-02,2026-02-04,bed & breakfast,High floor preferred
+280,2026-04-21,2026-04-22,room only,""
+281,2026-03-19,2026-03-23,all inclusive,Extra towels requested
+282,2026-03-19,2026-03-26,bed & breakfast,Vegetarian meals requested
+283,2026-03-16,2026-03-18,all inclusive,Extra towels requested
+284,2026-05-25,2026-06-04,bed & breakfast,""
+285,2026-02-27,2026-03-08,bed & breakfast,"Early check-in requested, subject to availability"
+286,2026-05-07,2026-05-17,bed & breakfast,Extra towels requested
+287,2026-01-12,2026-01-20,bed & breakfast,Connecting rooms requested
+288,2026-03-29,2026-03-30,all inclusive,""
+289,2026-04-27,2026-04-29,bed & breakfast,Quiet room preferred
+290,2026-02-10,2026-02-12,bed & breakfast,Vegetarian meals requested
+291,2026-05-27,2026-05-29,bed & breakfast,Extra towels requested
+292,2026-02-20,2026-02-28,bed & breakfast,""
+293,2026-04-07,2026-04-14,all inclusive,Airport transfer requested
+294,2026-04-03,2026-04-07,all inclusive,""
+295,2026-04-02,2026-04-10,bed & breakfast,Celebrating a birthday
+296,2026-02-21,2026-03-03,all inclusive,""
+297,2026-03-04,2026-03-06,bed & breakfast,Extra bed requested
+298,2026-03-23,2026-03-29,all inclusive,""
+299,2026-04-06,2026-04-11,all inclusive,""
+300,2026-01-09,2026-01-16,all inclusive,High floor preferred
+301,2026-05-20,2026-05-26,all inclusive,High floor preferred
+302,2026-02-22,2026-02-25,bed & breakfast,Late arrival expected
+303,2026-01-19,2026-01-23,all inclusive,Airport transfer requested
+304,2026-04-15,2026-04-17,bed & breakfast,Airport transfer requested
+305,2026-02-06,2026-02-09,bed & breakfast,Quiet room preferred
+306,2026-03-04,2026-03-05,bed & breakfast,Ground floor room preferred
+307,2026-01-15,2026-01-25,bed & breakfast,""
+308,2026-03-21,2026-03-27,all inclusive,Extra towels requested
+309,2026-02-12,2026-02-18,all inclusive,Vegetarian meals requested
+310,2026-05-25,2026-06-01,bed & breakfast,""
+311,2026-04-03,2026-04-06,bed & breakfast,High floor preferred
+312,2026-03-22,2026-03-31,all inclusive,""
+313,2026-03-03,2026-03-11,bed & breakfast,Celebrating a birthday
+314,2026-03-19,2026-03-29,bed & breakfast,Vegetarian meals requested
+315,2026-05-25,2026-05-26,bed & breakfast,""
+316,2026-04-02,2026-04-09,room only,""
+317,2026-05-01,2026-05-10,room only,"Early check-in requested, subject to availability"
+318,2026-03-10,2026-03-19,bed & breakfast,""
+319,2026-01-17,2026-01-18,bed & breakfast,""
+320,2026-02-08,2026-02-17,room only,Late arrival expected
+321,2026-02-17,2026-02-26,all inclusive,Celebrating a birthday
+322,2026-03-05,2026-03-08,bed & breakfast,Late arrival expected
+323,2026-04-15,2026-04-20,bed & breakfast,Quiet room preferred
+324,2026-03-25,2026-03-29,bed & breakfast,Quiet room preferred
+325,2026-05-01,2026-05-07,room only,""
+326,2026-03-08,2026-03-13,bed & breakfast,Vegetarian meals requested
+327,2026-02-20,2026-02-25,all inclusive,""
+328,2026-04-25,2026-04-30,all inclusive,Celebrating a birthday
+329,2026-05-11,2026-05-20,bed & breakfast,"Early check-in requested, subject to availability"
+330,2026-05-05,2026-05-08,bed & breakfast,Celebrating a birthday
+331,2026-04-17,2026-04-19,bed & breakfast,Celebrating a birthday
+332,2026-05-14,2026-05-20,all inclusive,""
+333,2026-03-29,2026-04-06,all inclusive,""
+334,2026-05-14,2026-05-15,all inclusive,""
+335,2026-03-25,2026-04-01,all inclusive,Extra bed requested
+336,2026-03-12,2026-03-21,bed & breakfast,""
+337,2026-01-11,2026-01-17,bed & breakfast,Celebrating a birthday
+338,2026-03-12,2026-03-15,bed & breakfast,""
+339,2026-02-15,2026-02-19,all inclusive,High floor preferred
+340,2026-04-19,2026-04-21,all inclusive,Vegetarian meals requested
+341,2026-01-10,2026-01-11,bed & breakfast,""
+342,2026-02-15,2026-02-24,room only,Family room preferred
+343,2026-02-12,2026-02-18,all inclusive,Extra towels requested
+344,2026-04-06,2026-04-08,bed & breakfast,""
+345,2026-04-02,2026-04-12,room only,Connecting rooms requested
+346,2026-04-25,2026-04-28,bed & breakfast,""
+347,2026-04-20,2026-04-22,room only,""
+348,2026-04-05,2026-04-07,all inclusive,""
+349,2026-02-11,2026-02-13,all inclusive,Family room preferred
+350,2026-04-04,2026-04-10,room only,Extra towels requested
+351,2026-01-25,2026-01-30,all inclusive,Family room preferred
+352,2026-02-03,2026-02-08,all inclusive,"Early check-in requested, subject to availability"
+353,2026-03-01,2026-03-04,bed & breakfast,Quiet room preferred
+354,2026-04-18,2026-04-22,bed & breakfast,Vegetarian meals requested
+355,2026-01-04,2026-01-11,room only,High floor preferred
+356,2026-01-30,2026-02-03,room only,""
+357,2026-03-16,2026-03-17,bed & breakfast,Celebrating a birthday
+358,2026-02-11,2026-02-16,bed & breakfast,""
+359,2026-03-16,2026-03-23,room only,""
+360,2026-03-07,2026-03-13,bed & breakfast,Quiet room preferred
+361,2026-02-05,2026-02-12,all inclusive,"Early check-in requested, subject to availability"
+362,2026-05-23,2026-05-27,bed & breakfast,Celebrating a birthday
+363,2026-05-27,2026-06-04,room only,Airport transfer requested
+364,2026-02-15,2026-02-17,all inclusive,"Early check-in requested, subject to availability"
+365,2026-03-15,2026-03-23,all inclusive,Ground floor room preferred
+366,2026-01-05,2026-01-06,room only,Family room preferred
+367,2026-02-10,2026-02-11,bed & breakfast,Vegetarian meals requested
+368,2026-02-10,2026-02-13,all inclusive,Celebrating a birthday
+369,2026-05-23,2026-05-29,all inclusive,""
+370,2026-01-04,2026-01-08,bed & breakfast,Extra towels requested
+371,2026-01-24,2026-02-01,bed & breakfast,Celebrating a birthday
+372,2026-03-31,2026-04-09,all inclusive,Late arrival expected
+373,2026-05-29,2026-06-07,bed & breakfast,Extra towels requested
+374,2026-05-27,2026-05-31,bed & breakfast,Extra towels requested
+375,2026-01-03,2026-01-13,bed & breakfast,""
+376,2026-03-06,2026-03-11,room only,""
+377,2026-01-16,2026-01-18,all inclusive,""
+378,2026-05-13,2026-05-18,bed & breakfast,Airport transfer requested
+379,2026-05-22,2026-06-01,bed & breakfast,Extra towels requested
+380,2026-01-20,2026-01-22,bed & breakfast,Late arrival expected
+381,2026-05-04,2026-05-09,bed & breakfast,"Early check-in requested, subject to availability"
+382,2026-02-18,2026-02-19,bed & breakfast,""
+383,2026-03-19,2026-03-22,all inclusive,""
+384,2026-04-22,2026-04-29,room only,Ground floor room preferred
+385,2026-01-06,2026-01-09,bed & breakfast,Quiet room preferred
+386,2026-03-27,2026-03-29,all inclusive,Vegetarian meals requested
+387,2026-03-24,2026-03-31,bed & breakfast,""
+388,2026-01-25,2026-01-29,bed & breakfast,Extra bed requested
+389,2026-03-31,2026-04-05,all inclusive,Late arrival expected
+390,2026-01-27,2026-01-30,bed & breakfast,""
+391,2026-01-09,2026-01-17,all inclusive,Late arrival expected
+392,2026-02-15,2026-02-17,bed & breakfast,Celebrating a birthday
+393,2026-05-19,2026-05-21,room only,"Early check-in requested, subject to availability"
+394,2026-02-15,2026-02-21,all inclusive,Vegetarian meals requested
+395,2026-02-02,2026-02-06,all inclusive,""
+396,2026-02-28,2026-03-07,bed & breakfast,Extra towels requested
+397,2026-04-26,2026-05-01,all inclusive,High floor preferred
+398,2026-01-02,2026-01-09,bed & breakfast,""
+399,2026-02-18,2026-02-23,bed & breakfast,""
+400,2026-04-16,2026-04-24,room only,Late arrival expected
+401,2026-05-12,2026-05-14,room only,""
+402,2026-04-01,2026-04-04,bed & breakfast,"Early check-in requested, subject to availability"
+403,2026-03-04,2026-03-12,bed & breakfast,""
+404,2026-05-26,2026-06-04,bed & breakfast,""
+405,2026-01-30,2026-02-04,bed & breakfast,"Early check-in requested, subject to availability"
+406,2026-04-01,2026-04-05,all inclusive,Celebrating a birthday
+407,2026-04-23,2026-05-01,room only,Airport transfer requested
+408,2026-05-28,2026-05-29,all inclusive,Vegetarian meals requested
+409,2026-02-01,2026-02-11,bed & breakfast,""
+410,2026-03-29,2026-04-04,room only,Airport transfer requested
+411,2026-04-10,2026-04-17,all inclusive,High floor preferred
+412,2026-01-18,2026-01-26,bed & breakfast,"Early check-in requested, subject to availability"
+413,2026-05-12,2026-05-20,room only,Extra towels requested
+414,2026-04-10,2026-04-16,bed & breakfast,""
+415,2026-02-20,2026-02-27,room only,Late arrival expected
+416,2026-01-09,2026-01-14,room only,Vegetarian meals requested
+417,2026-01-04,2026-01-07,room only,""
+418,2026-01-21,2026-01-26,bed & breakfast,""
+419,2026-02-12,2026-02-19,bed & breakfast,Ground floor room preferred
+420,2026-04-02,2026-04-10,bed & breakfast,""
+421,2026-05-01,2026-05-09,bed & breakfast,""
+422,2026-02-16,2026-02-17,all inclusive,""
+423,2026-01-08,2026-01-11,bed & breakfast,""
+424,2026-04-09,2026-04-11,room only,""
+425,2026-03-26,2026-03-30,room only,""
+426,2026-03-04,2026-03-06,room only,""
+427,2026-01-11,2026-01-13,all inclusive,Extra towels requested
+428,2026-03-24,2026-04-01,all inclusive,Ground floor room preferred
+429,2026-02-12,2026-02-13,all inclusive,Ground floor room preferred
+430,2026-01-12,2026-01-14,room only,""
+431,2026-01-25,2026-01-27,bed & breakfast,Quiet room preferred
+432,2026-01-03,2026-01-04,all inclusive,"Early check-in requested, subject to availability"
+433,2026-05-25,2026-05-28,bed & breakfast,Ground floor room preferred
+434,2026-03-02,2026-03-07,all inclusive,High floor preferred
+435,2026-04-16,2026-04-21,room only,""
+436,2026-04-13,2026-04-22,room only,Ground floor room preferred
+437,2026-04-02,2026-04-03,room only,Celebrating a birthday
+438,2026-02-19,2026-02-28,all inclusive,Ground floor room preferred
+439,2026-01-04,2026-01-09,room only,""
+440,2026-04-30,2026-05-09,bed & breakfast,Airport transfer requested
+441,2026-03-03,2026-03-13,bed & breakfast,""
+442,2026-04-02,2026-04-11,all inclusive,Late arrival expected
+443,2026-03-14,2026-03-22,bed & breakfast,Airport transfer requested
+444,2026-03-30,2026-04-09,bed & breakfast,Late arrival expected
+445,2026-05-24,2026-05-26,all inclusive,Quiet room preferred
+446,2026-02-03,2026-02-09,room only,""
+447,2026-01-27,2026-02-01,bed & breakfast,""
+448,2026-03-09,2026-03-16,all inclusive,""
+449,2026-02-22,2026-02-25,bed & breakfast,Extra bed requested
+450,2026-02-28,2026-03-04,all inclusive,Airport transfer requested
+451,2026-04-14,2026-04-23,bed & breakfast,Extra towels requested
+452,2026-04-02,2026-04-08,bed & breakfast,""
+453,2026-03-18,2026-03-27,bed & breakfast,Quiet room preferred
+454,2026-03-30,2026-04-09,bed & breakfast,Airport transfer requested
+455,2026-03-26,2026-04-03,all inclusive,Family room preferred
+456,2026-02-08,2026-02-11,all inclusive,Airport transfer requested
+457,2026-04-25,2026-05-05,all inclusive,High floor preferred
+458,2026-01-25,2026-01-31,all inclusive,Extra towels requested
+459,2026-02-02,2026-02-12,bed & breakfast,Late arrival expected
+460,2026-01-25,2026-01-29,room only,Quiet room preferred
+461,2026-04-26,2026-04-29,bed & breakfast,Quiet room preferred
+462,2026-04-08,2026-04-15,room only,Late arrival expected
+463,2026-02-07,2026-02-14,bed & breakfast,Family room preferred
+464,2026-04-28,2026-05-08,room only,""
+465,2026-01-13,2026-01-18,bed & breakfast,""
+466,2026-04-28,2026-05-08,all inclusive,Extra towels requested
+467,2026-01-07,2026-01-13,all inclusive,Vegetarian meals requested
+468,2026-01-08,2026-01-18,bed & breakfast,Late arrival expected
+469,2026-03-11,2026-03-16,room only,Quiet room preferred
+470,2026-02-11,2026-02-20,room only,""
+471,2026-01-03,2026-01-10,room only,Ground floor room preferred
+472,2026-03-01,2026-03-11,room only,High floor preferred
+473,2026-03-01,2026-03-02,all inclusive,Extra towels requested
+474,2026-01-25,2026-01-28,bed & breakfast,Celebrating a birthday
+475,2026-05-07,2026-05-13,room only,Celebrating a birthday
+476,2026-02-12,2026-02-18,all inclusive,Ground floor room preferred
+477,2026-05-21,2026-05-31,all inclusive,Late arrival expected
+478,2026-03-18,2026-03-22,bed & breakfast,Late arrival expected
+479,2026-01-07,2026-01-08,all inclusive,""
+480,2026-01-15,2026-01-21,all inclusive,Connecting rooms requested
+481,2026-01-06,2026-01-14,bed & breakfast,Late arrival expected
+482,2026-04-28,2026-04-29,room only,Quiet room preferred
+483,2026-02-28,2026-03-03,bed & breakfast,Quiet room preferred
+484,2026-01-01,2026-01-08,bed & breakfast,""
+485,2026-05-14,2026-05-22,bed & breakfast,""
+486,2026-03-06,2026-03-14,all inclusive,""
+487,2026-02-21,2026-02-23,bed & breakfast,Celebrating a birthday
+488,2026-02-05,2026-02-07,bed & breakfast,Airport transfer requested
+489,2026-01-17,2026-01-26,room only,""
+490,2026-05-04,2026-05-11,room only,Quiet room preferred
+491,2026-01-05,2026-01-08,all inclusive,""
+492,2026-03-10,2026-03-18,all inclusive,""
+493,2026-05-27,2026-06-01,room only,Vegetarian meals requested
+494,2026-04-07,2026-04-15,room only,""
+495,2026-01-17,2026-01-18,room only,Extra towels requested
+496,2026-05-12,2026-05-17,all inclusive,Ground floor room preferred
+497,2026-04-04,2026-04-14,bed & breakfast,""
+498,2026-03-17,2026-03-22,bed & breakfast,Late arrival expected
+499,2026-04-11,2026-04-21,room only,Airport transfer requested
+500,2026-05-01,2026-05-04,all inclusive,Family room preferred
+501,2026-07-20,2026-07-30,bed & breakfast,""
+502,2026-09-05,2026-09-14,all inclusive,High floor preferred
+503,2026-09-23,2026-10-01,bed & breakfast,Extra towels requested
+504,2026-10-10,2026-10-20,all inclusive,""
+505,2026-09-03,2026-09-12,room only,""
+506,2026-10-29,2026-10-30,all inclusive,Late arrival expected
+507,2026-10-22,2026-10-31,room only,Ground floor room preferred
+508,2026-09-03,2026-09-12,all inclusive,""
+509,2026-07-15,2026-07-22,bed & breakfast,Celebrating a birthday
+510,2026-11-30,2026-12-07,room only,""
+511,2026-08-12,2026-08-16,room only,Airport transfer requested
+512,2026-07-23,2026-07-28,bed & breakfast,""
+513,2026-12-11,2026-12-16,all inclusive,Ground floor room preferred
+514,2026-09-28,2026-10-06,all inclusive,High floor preferred
+515,2026-12-11,2026-12-15,bed & breakfast,Quiet room preferred
+516,2026-07-21,2026-07-23,bed & breakfast,Celebrating a birthday
+517,2026-10-19,2026-10-23,all inclusive,Ground floor room preferred
+518,2026-10-21,2026-10-26,all inclusive,Celebrating a birthday
+519,2026-07-30,2026-08-02,room only,Connecting rooms requested
+520,2026-07-12,2026-07-13,bed & breakfast,Family room preferred
+521,2026-07-27,2026-07-30,bed & breakfast,""
+522,2026-10-19,2026-10-21,all inclusive,Late arrival expected
+523,2026-09-22,2026-09-23,all inclusive,""
+524,2026-11-03,2026-11-12,room only,""
+525,2026-09-08,2026-09-15,bed & breakfast,Quiet room preferred
+526,2026-07-24,2026-07-25,bed & breakfast,Vegetarian meals requested
+527,2026-11-24,2026-11-26,bed & breakfast,Connecting rooms requested
+528,2026-09-08,2026-09-09,bed & breakfast,Quiet room preferred
+529,2026-10-28,2026-11-07,bed & breakfast,Family room preferred
+530,2026-07-28,2026-07-30,bed & breakfast,""
+531,2026-10-03,2026-10-13,bed & breakfast,Extra towels requested
+532,2026-08-12,2026-08-17,bed & breakfast,Quiet room preferred
+533,2026-12-02,2026-12-06,room only,Quiet room preferred
+534,2026-08-20,2026-08-22,bed & breakfast,"Early check-in requested, subject to availability"
+535,2026-08-08,2026-08-17,all inclusive,""
+536,2026-10-31,2026-11-06,all inclusive,High floor preferred
+537,2026-07-21,2026-07-29,bed & breakfast,""
+538,2026-09-04,2026-09-12,bed & breakfast,""
+539,2026-07-14,2026-07-17,bed & breakfast,High floor preferred
+540,2026-11-29,2026-12-05,bed & breakfast,High floor preferred
+541,2026-09-23,2026-09-30,all inclusive,""
+542,2026-09-01,2026-09-07,all inclusive,""
+543,2026-07-14,2026-07-22,all inclusive,Connecting rooms requested
+544,2026-12-12,2026-12-13,bed & breakfast,Ground floor room preferred
+545,2026-08-11,2026-08-16,all inclusive,Airport transfer requested
+546,2026-09-16,2026-09-21,all inclusive,"Early check-in requested, subject to availability"
+547,2026-07-25,2026-08-04,room only,High floor preferred
+548,2026-09-01,2026-09-10,bed & breakfast,Family room preferred
+549,2026-07-16,2026-07-18,room only,Late arrival expected
+550,2026-11-16,2026-11-17,room only,Vegetarian meals requested
+551,2026-09-30,2026-10-07,all inclusive,""
+552,2026-11-16,2026-11-21,room only,""
+553,2026-12-01,2026-12-03,bed & breakfast,""
+554,2026-08-16,2026-08-21,bed & breakfast,Celebrating a birthday
+555,2026-09-07,2026-09-17,room only,""
+556,2026-09-24,2026-10-04,bed & breakfast,""
+557,2026-11-25,2026-12-01,bed & breakfast,Extra bed requested
+558,2026-09-28,2026-10-01,bed & breakfast,Extra bed requested
+559,2026-08-22,2026-08-24,all inclusive,Extra towels requested
+560,2026-10-23,2026-10-29,bed & breakfast,""
+561,2026-07-25,2026-07-30,all inclusive,""
+562,2026-11-30,2026-12-02,room only,Family room preferred
+563,2026-10-13,2026-10-22,bed & breakfast,Family room preferred
+564,2026-11-09,2026-11-17,bed & breakfast,Ground floor room preferred
+565,2026-11-13,2026-11-19,all inclusive,Quiet room preferred
+566,2026-08-07,2026-08-12,bed & breakfast,""
+567,2026-07-24,2026-08-02,bed & breakfast,Vegetarian meals requested
+568,2026-07-26,2026-08-04,bed & breakfast,Vegetarian meals requested
+569,2026-12-07,2026-12-11,bed & breakfast,Late arrival expected
+570,2026-10-15,2026-10-22,bed & breakfast,Late arrival expected
+571,2026-10-21,2026-10-30,all inclusive,Late arrival expected
+572,2026-11-16,2026-11-17,bed & breakfast,Extra bed requested
+573,2026-11-21,2026-11-26,bed & breakfast,Airport transfer requested
+574,2026-11-04,2026-11-07,room only,"Early check-in requested, subject to availability"
+575,2026-08-06,2026-08-14,bed & breakfast,Late arrival expected
+576,2026-12-07,2026-12-15,all inclusive,High floor preferred
+577,2026-07-17,2026-07-21,all inclusive,Extra bed requested
+578,2026-10-12,2026-10-20,bed & breakfast,""
+579,2026-11-24,2026-12-04,room only,Vegetarian meals requested
+580,2026-11-03,2026-11-10,all inclusive,Late arrival expected
+581,2026-09-01,2026-09-04,room only,"Early check-in requested, subject to availability"
+582,2026-08-19,2026-08-21,bed & breakfast,Ground floor room preferred
+583,2026-09-15,2026-09-16,room only,Late arrival expected
+584,2026-08-19,2026-08-23,bed & breakfast,Extra towels requested
+585,2026-11-13,2026-11-23,all inclusive,Airport transfer requested
+586,2026-08-25,2026-09-02,bed & breakfast,"Early check-in requested, subject to availability"
+587,2026-08-24,2026-08-29,bed & breakfast,Airport transfer requested
+588,2026-12-15,2026-12-19,bed & breakfast,Vegetarian meals requested
+589,2026-11-24,2026-11-28,room only,Airport transfer requested
+590,2026-12-09,2026-12-17,bed & breakfast,""
+591,2026-08-30,2026-09-06,bed & breakfast,""
+592,2026-10-04,2026-10-08,bed & breakfast,Ground floor room preferred
+593,2026-10-11,2026-10-17,bed & breakfast,""
+594,2026-08-05,2026-08-14,room only,Family room preferred
+595,2026-08-30,2026-09-07,all inclusive,"Early check-in requested, subject to availability"
+596,2026-08-09,2026-08-19,bed & breakfast,Quiet room preferred
+597,2026-12-13,2026-12-23,all inclusive,Ground floor room preferred
+598,2026-10-13,2026-10-14,bed & breakfast,Celebrating a birthday
+599,2026-08-26,2026-08-27,bed & breakfast,""
+600,2026-09-16,2026-09-22,room only,Late arrival expected
+601,2026-12-03,2026-12-06,all inclusive,Prefers a quiet room
+602,2026-12-04,2026-12-07,all inclusive,Prefers a quiet room
